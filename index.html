@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>答案之书 · Book of Answers</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=ZCOOL+KuaiLe&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lov" id="lov"><div class="lsp"></div><div class="lt">答案正在苏醒...</div></div>
+<canvas id="starfield"></canvas>
+<canvas id="handPcv"></canvas>
+<video id="videoEl" autoplay playsinline muted></video>
+<div class="dot" id="dot">感知初始化...</div>
+<div class="scene">
+  <div class="carousel"><div class="carousel-inner" id="ci"></div></div>
+  <div class="mcw">
+    <div class="pr"></div><div class="pr"></div><div class="pr"></div>
+    <div class="mc" id="mc"></div><div class="mci" id="mci"></div>
+  </div>
+  <div class="hint" id="hint">展开你的手掌 · 揭示答案之书<span class="sub" id="hsub">伸出手掌，感应答案之力</span></div>
+</div>
+<div class="fring" id="fring">
+  <svg viewBox="0 0 200 200"><circle class="bc" cx="100" cy="100" r="90"/><circle class="pc" id="fc" cx="100" cy="100" r="90" transform="rotate(-90 100 100)"/></svg>
+  <div class="ft">答案凝聚中</div>
+</div>
+<canvas id="particleBurst"></canvas>
+<div class="flash" id="flash"></div>
+<script type="module" src="app.js"></script>
+<script>
+// Failsafe: always hide loading overlay after 3s regardless of module loading
+setTimeout(function(){var l=document.getElementById('lov');if(l&&!l.classList.contains('fade')){l.classList.add('fade');setTimeout(function(){l.style.display='none'},800)}},3000);
+</script>
+</body>
+</html>
